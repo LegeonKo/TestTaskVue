@@ -5,6 +5,8 @@ import type { Account } from '@/types'
 import { useAccountStore } from '@/stores/account.ts'
 import { storeToRefs } from 'pinia'
 import DeleteIcon from '@/components/Icons/DeleteIcon.vue'
+import EyeIcon from '@/components/Icons/EyeIcon.vue'
+import EyeDisabledIcon from '@/components/Icons/EyeDisabledIcon.vue'
 
 interface SelectOption {
   value: string;
@@ -13,6 +15,7 @@ interface SelectOption {
 
 const emits = defineEmits(['delete']);
 const model = defineModel<Account>();
+const isShowPassword = ref<boolean>(false);
 
 const selectOptions: SelectOption[] = [
   {
@@ -42,6 +45,10 @@ watch(() => model.value?.type, (newType) => {
     model.value.password = null
   }
 })
+
+const togglePassword = () => {
+  isShowPassword.value = !isShowPassword.value;
+}
 
 const rules = computed<FormRules>(() => {
   const currentModel = model.value
@@ -153,10 +160,15 @@ const handleBlur = async () => {
     <el-form-item v-if="!isLdap" prop="password">
       <el-input
         v-model="model.password"
-        type="password"
+        :type="isShowPassword ? 'text' : 'password'"
         :maxlength="100"
         @blur="handleBlur"
-      />
+      >
+        <template #suffix>
+          <EyeIcon class="cursor-pointer" v-if="!isShowPassword" @click="togglePassword" />
+          <EyeDisabledIcon class="cursor-pointer" v-else @click="togglePassword" />
+        </template>
+      </el-input>
     </el-form-item>
 
     <el-form-item>

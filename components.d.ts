@@ -20,6 +20,8 @@ declare module 'vue' {
     ElInput: typeof import('element-plus/es')['ElInput']
     ElOption: typeof import('element-plus/es')['ElOption']
     ElSelect: typeof import('element-plus/es')['ElSelect']
+    EyeDisabledIcon: typeof import('./src/components/Icons/EyeDisabledIcon.vue')['default']
+    EyeIcon: typeof import('./src/components/Icons/EyeIcon.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     UserAccount: typeof import('./src/components/UserAccount.vue')['default']
