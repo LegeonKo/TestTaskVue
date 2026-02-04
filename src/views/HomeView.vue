@@ -1,38 +1,13 @@
 <script setup lang="ts">
-import { ref } from 'vue';
 import UserAccount from '@/components/UserAccount.vue'
-import type { Account } from '@/types'
 import AddIcon from '@/components/Icons/AddIcon.vue'
+import { useAccountStore } from '@/stores/account.ts'
+import { storeToRefs } from 'pinia'
 
-const accountData = ref<Account[]>([{
-  marks: '',
-  type: 'local',
-  login: '',
-  password: '',
-}]);
+const accountStore = useAccountStore();
+const { accounts } = storeToRefs(accountStore);
+const { handleDeleteAccountNote, handleAddAccountNote } = accountStore;
 
-const handleAddAccountNote = () => {
-  accountData.value.push({
-    marks: '',
-    type: 'local',
-    login: '',
-    password: '',
-  });
-}
-
-const handleDeleteAccountNote = (index: number) => {
-  if (accountData.value.length > 1) {
-    accountData.value.splice(index, 1);
-    return
-  }
-
-  accountData.value[0] = {
-    marks: '',
-    type: 'local',
-    login: '',
-    password: '',
-  }
-}
 </script>
 
 <template>
@@ -56,7 +31,12 @@ const handleDeleteAccountNote = (index: number) => {
         <div>Пароль</div>
       </div>
       <div class="flex flex-col gap-2">
-        <UserAccount v-for="(account, index) in accountData" :key="index" v-model="accountData[index]" @delete="handleDeleteAccountNote(index)" />
+        <UserAccount 
+          v-for="(account, index) in accounts" 
+          :key="index" 
+          v-model="accounts[index]" 
+          @delete="handleDeleteAccountNote(index)" 
+        />
       </div>
     </div>
   </div>

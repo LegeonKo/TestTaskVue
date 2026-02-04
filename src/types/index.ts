@@ -1,6 +1,6 @@
 export interface Account {
-  marks: string;
+  marks: string[];
   type: string;
   login: string;
-  password?: string;
+  password?: string | null;
 }
