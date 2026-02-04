@@ -33,6 +33,7 @@ const RAW_RUNTIME_STATE =
           ["@vitejs/plugin-vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:6.0.4"],\
           ["@vue/eslint-config-typescript", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:14.6.0"],\
           ["@vue/tsconfig", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:0.8.1"],\
+          ["element-plus", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:2.13.2"],\
           ["eslint", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:9.39.2"],\
           ["eslint-config-prettier", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:10.1.8"],\
           ["eslint-plugin-oxlint", "npm:1.42.0"],\
@@ -44,6 +45,8 @@ const RAW_RUNTIME_STATE =
           ["prettier", "npm:3.8.1"],\
           ["testtaskvue", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
+          ["unplugin-auto-import", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:21.0.0"],\
+          ["unplugin-vue-components", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:31.0.0"],\
           ["vite", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:7.3.1"],\
           ["vite-plugin-vue-devtools", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:8.0.6"],\
           ["vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:3.5.27"],\
@@ -530,6 +533,37 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@ctrl/tinycolor", [\
+      ["npm:3.6.1", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@ctrl-tinycolor-npm-3.6.1-069c7f7e08-10c0.zip/node_modules/@ctrl/tinycolor/",\
+        "packageDependencies": [\
+          ["@ctrl/tinycolor", "npm:3.6.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@element-plus/icons-vue", [\
+      ["npm:2.3.2", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@element-plus-icons-vue-npm-2.3.2-860983dfc1-10c0.zip/node_modules/@element-plus/icons-vue/",\
+        "packageDependencies": [\
+          ["@element-plus/icons-vue", "npm:2.3.2"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:f49f13a98b3d0c60c1b268894f40a62826b37b04ba79191fe7e5f29eac89780af3baa225d02556a3bac326dedca31ba53a4c4870b7aec63ca56e2b4889f67bad#npm:2.3.2", {\
+        "packageLocation": "./.yarn/__virtual__/@element-plus-icons-vue-virtual-3a09178971/2/Users/legeon/AppData/Local/Yarn/Berry/cache/@element-plus-icons-vue-npm-2.3.2-860983dfc1-10c0.zip/node_modules/@element-plus/icons-vue/",\
+        "packageDependencies": [\
+          ["@element-plus/icons-vue", "virtual:f49f13a98b3d0c60c1b268894f40a62826b37b04ba79191fe7e5f29eac89780af3baa225d02556a3bac326dedca31ba53a4c4870b7aec63ca56e2b4889f67bad#npm:2.3.2"],\
+          ["@types/vue", null],\
+          ["vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:3.5.27"]\
+        ],\
+        "packagePeers": [\
+          "@types/vue",\
+          "vue"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@esbuild/aix-ppc64", [\
       ["npm:0.27.2", {\
         "packageLocation": "./.yarn/unplugged/@esbuild-aix-ppc64-npm-0.27.2-345b18ab38/node_modules/@esbuild/aix-ppc64/",\
@@ -871,6 +905,36 @@ const RAW_RUNTIME_STATE =
           ["@eslint/core", "npm:0.17.0"],\
           ["@eslint/plugin-kit", "npm:0.4.1"],\
           ["levn", "npm:0.4.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@floating-ui/core", [\
+      ["npm:1.7.4", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@floating-ui-core-npm-1.7.4-0664755185-10c0.zip/node_modules/@floating-ui/core/",\
+        "packageDependencies": [\
+          ["@floating-ui/core", "npm:1.7.4"],\
+          ["@floating-ui/utils", "npm:0.2.10"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@floating-ui/dom", [\
+      ["npm:1.7.5", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@floating-ui-dom-npm-1.7.5-7077c9121c-10c0.zip/node_modules/@floating-ui/dom/",\
+        "packageDependencies": [\
+          ["@floating-ui/core", "npm:1.7.4"],\
+          ["@floating-ui/dom", "npm:1.7.5"],\
+          ["@floating-ui/utils", "npm:0.2.10"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@floating-ui/utils", [\
+      ["npm:0.2.10", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@floating-ui-utils-npm-0.2.10-5e22e99242-10c0.zip/node_modules/@floating-ui/utils/",\
+        "packageDependencies": [\
+          ["@floating-ui/utils", "npm:0.2.10"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1363,6 +1427,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@sxzz/popperjs-es", [\
+      ["npm:2.11.8", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@sxzz-popperjs-es-npm-2.11.8-84ae1e7f1e-10c0.zip/node_modules/@sxzz/popperjs-es/",\
+        "packageDependencies": [\
+          ["@sxzz/popperjs-es", "npm:2.11.8"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@tsconfig/node24", [\
       ["npm:24.0.4", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@tsconfig-node24-npm-24.0.4-fdd4c126df-10c0.zip/node_modules/@tsconfig/node24/",\
@@ -1390,12 +1463,40 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@types/lodash", [\
+      ["npm:4.17.23", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@types-lodash-npm-4.17.23-cc83cf40c9-10c0.zip/node_modules/@types/lodash/",\
+        "packageDependencies": [\
+          ["@types/lodash", "npm:4.17.23"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@types/lodash-es", [\
+      ["npm:4.17.12", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@types-lodash-es-npm-4.17.12-87dce3f795-10c0.zip/node_modules/@types/lodash-es/",\
+        "packageDependencies": [\
+          ["@types/lodash", "npm:4.17.23"],\
+          ["@types/lodash-es", "npm:4.17.12"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@types/node", [\
       ["npm:24.10.10", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@types-node-npm-24.10.10-c15756552a-10c0.zip/node_modules/@types/node/",\
         "packageDependencies": [\
           ["@types/node", "npm:24.10.10"],\
           ["undici-types", "npm:7.16.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@types/web-bluetooth", [\
+      ["npm:0.0.20", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@types-web-bluetooth-npm-0.0.20-b0f3bdd4e5-10c0.zip/node_modules/@types/web-bluetooth/",\
+        "packageDependencies": [\
+          ["@types/web-bluetooth", "npm:0.0.20"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2082,6 +2183,38 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@vueuse/core", [\
+      ["npm:10.11.1", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@vueuse-core-npm-10.11.1-64166ea98a-10c0.zip/node_modules/@vueuse/core/",\
+        "packageDependencies": [\
+          ["@types/web-bluetooth", "npm:0.0.20"],\
+          ["@vueuse/core", "npm:10.11.1"],\
+          ["@vueuse/metadata", "npm:10.11.1"],\
+          ["@vueuse/shared", "npm:10.11.1"],\
+          ["vue-demi", "virtual:a99422e874d208156dd9d6ebb211d238c2c2781bad5b97d698646bb56d7d911397accdf9aa3a680ce9b8d55360f7099b247d5b6cb7e147a60e80fe1509787400#npm:0.14.10"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@vueuse/metadata", [\
+      ["npm:10.11.1", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@vueuse-metadata-npm-10.11.1-b4decd9264-10c0.zip/node_modules/@vueuse/metadata/",\
+        "packageDependencies": [\
+          ["@vueuse/metadata", "npm:10.11.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@vueuse/shared", [\
+      ["npm:10.11.1", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/@vueuse-shared-npm-10.11.1-a99422e874-10c0.zip/node_modules/@vueuse/shared/",\
+        "packageDependencies": [\
+          ["@vueuse/shared", "npm:10.11.1"],\
+          ["vue-demi", "virtual:a99422e874d208156dd9d6ebb211d238c2c2781bad5b97d698646bb56d7d911397accdf9aa3a680ce9b8d55360f7099b247d5b6cb7e147a60e80fe1509787400#npm:0.14.10"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["abbrev", [\
       ["npm:4.0.0", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/abbrev-npm-4.0.0-7d848a1ef0-10c0.zip/node_modules/abbrev/",\
@@ -2206,6 +2339,15 @@ const RAW_RUNTIME_STATE =
           ["@babel/parser", "npm:7.29.0"],\
           ["ast-kit", "npm:2.2.0"],\
           ["ast-walker-scope", "npm:0.8.3"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["async-validator", [\
+      ["npm:4.2.5", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/async-validator-npm-4.2.5-4d61110c66-10c0.zip/node_modules/async-validator/",\
+        "packageDependencies": [\
+          ["async-validator", "npm:4.2.5"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2460,6 +2602,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["dayjs", [\
+      ["npm:1.11.19", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/dayjs-npm-1.11.19-7112eeb750-10c0.zip/node_modules/dayjs/",\
+        "packageDependencies": [\
+          ["dayjs", "npm:1.11.19"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["debug", [\
       ["npm:4.4.3", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/debug-npm-4.4.3-0105c6123a-10c0.zip/node_modules/debug/",\
@@ -2526,6 +2677,45 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/electron-to-chromium-npm-1.5.286-82d0e88239-10c0.zip/node_modules/electron-to-chromium/",\
         "packageDependencies": [\
           ["electron-to-chromium", "npm:1.5.286"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["element-plus", [\
+      ["npm:2.13.2", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/element-plus-npm-2.13.2-2e67f0cde9-10c0.zip/node_modules/element-plus/",\
+        "packageDependencies": [\
+          ["element-plus", "npm:2.13.2"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:2.13.2", {\
+        "packageLocation": "./.yarn/__virtual__/element-plus-virtual-f49f13a98b/2/Users/legeon/AppData/Local/Yarn/Berry/cache/element-plus-npm-2.13.2-2e67f0cde9-10c0.zip/node_modules/element-plus/",\
+        "packageDependencies": [\
+          ["@ctrl/tinycolor", "npm:3.6.1"],\
+          ["@element-plus/icons-vue", "virtual:f49f13a98b3d0c60c1b268894f40a62826b37b04ba79191fe7e5f29eac89780af3baa225d02556a3bac326dedca31ba53a4c4870b7aec63ca56e2b4889f67bad#npm:2.3.2"],\
+          ["@floating-ui/dom", "npm:1.7.5"],\
+          ["@popperjs/core", [\
+            "@sxzz/popperjs-es",\
+            "npm:2.11.8"\
+          ]],\
+          ["@types/lodash", "npm:4.17.23"],\
+          ["@types/lodash-es", "npm:4.17.12"],\
+          ["@types/vue", null],\
+          ["@vueuse/core", "npm:10.11.1"],\
+          ["async-validator", "npm:4.2.5"],\
+          ["dayjs", "npm:1.11.19"],\
+          ["element-plus", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:2.13.2"],\
+          ["lodash", "npm:4.17.23"],\
+          ["lodash-es", "npm:4.17.23"],\
+          ["lodash-unified", "virtual:f49f13a98b3d0c60c1b268894f40a62826b37b04ba79191fe7e5f29eac89780af3baa225d02556a3bac326dedca31ba53a4c4870b7aec63ca56e2b4889f67bad#npm:1.0.3"],\
+          ["memoize-one", "npm:6.0.0"],\
+          ["normalize-wheel-es", "npm:1.2.0"],\
+          ["vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:3.5.27"]\
+        ],\
+        "packagePeers": [\
+          "@types/vue",\
+          "vue"\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2625,6 +2815,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/escape-string-regexp-npm-4.0.0-4b531d8d59-10c0.zip/node_modules/escape-string-regexp/",\
         "packageDependencies": [\
           ["escape-string-regexp", "npm:4.0.0"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:5.0.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/escape-string-regexp-npm-5.0.0-a663e825ce-10c0.zip/node_modules/escape-string-regexp/",\
+        "packageDependencies": [\
+          ["escape-string-regexp", "npm:5.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2830,6 +3027,14 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/estree-walker-npm-2.0.2-dfab42f65c-10c0.zip/node_modules/estree-walker/",\
         "packageDependencies": [\
           ["estree-walker", "npm:2.0.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:3.0.3", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/estree-walker-npm-3.0.3-0372979673-10c0.zip/node_modules/estree-walker/",\
+        "packageDependencies": [\
+          ["@types/estree", "npm:1.0.8"],\
+          ["estree-walker", "npm:3.0.3"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -3264,6 +3469,13 @@ const RAW_RUNTIME_STATE =
           ["js-tokens", "npm:4.0.0"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:9.0.1", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/js-tokens-npm-9.0.1-3ed793c0c1-10c0.zip/node_modules/js-tokens/",\
+        "packageDependencies": [\
+          ["js-tokens", "npm:9.0.1"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["js-yaml", [\
@@ -3391,6 +3603,50 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["lodash", [\
+      ["npm:4.17.23", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/lodash-npm-4.17.23-50bdb1c01a-10c0.zip/node_modules/lodash/",\
+        "packageDependencies": [\
+          ["lodash", "npm:4.17.23"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["lodash-es", [\
+      ["npm:4.17.23", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/lodash-es-npm-4.17.23-b4279789e6-10c0.zip/node_modules/lodash-es/",\
+        "packageDependencies": [\
+          ["lodash-es", "npm:4.17.23"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["lodash-unified", [\
+      ["npm:1.0.3", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/lodash-unified-npm-1.0.3-89bb63a98a-10c0.zip/node_modules/lodash-unified/",\
+        "packageDependencies": [\
+          ["lodash-unified", "npm:1.0.3"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:f49f13a98b3d0c60c1b268894f40a62826b37b04ba79191fe7e5f29eac89780af3baa225d02556a3bac326dedca31ba53a4c4870b7aec63ca56e2b4889f67bad#npm:1.0.3", {\
+        "packageLocation": "./.yarn/__virtual__/lodash-unified-virtual-3727177e87/2/Users/legeon/AppData/Local/Yarn/Berry/cache/lodash-unified-npm-1.0.3-89bb63a98a-10c0.zip/node_modules/lodash-unified/",\
+        "packageDependencies": [\
+          ["@types/lodash", "npm:4.17.23"],\
+          ["@types/lodash-es", "npm:4.17.12"],\
+          ["lodash", "npm:4.17.23"],\
+          ["lodash-es", "npm:4.17.23"],\
+          ["lodash-unified", "virtual:f49f13a98b3d0c60c1b268894f40a62826b37b04ba79191fe7e5f29eac89780af3baa225d02556a3bac326dedca31ba53a4c4870b7aec63ca56e2b4889f67bad#npm:1.0.3"]\
+        ],\
+        "packagePeers": [\
+          "@types/lodash-es",\
+          "@types/lodash",\
+          "lodash-es",\
+          "lodash"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["lodash.merge", [\
       ["npm:4.6.2", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/lodash.merge-npm-4.6.2-77cb4416bf-10c0.zip/node_modules/lodash.merge/",\
@@ -3453,6 +3709,15 @@ const RAW_RUNTIME_STATE =
           ["proc-log", "npm:6.1.0"],\
           ["promise-retry", "npm:2.0.1"],\
           ["ssri", "npm:13.0.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["memoize-one", [\
+      ["npm:6.0.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/memoize-one-npm-6.0.0-8b2a2cd020-10c0.zip/node_modules/memoize-one/",\
+        "packageDependencies": [\
+          ["memoize-one", "npm:6.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -3713,6 +3978,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["normalize-wheel-es", [\
+      ["npm:1.2.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/normalize-wheel-es-npm-1.2.0-289d293fbf-10c0.zip/node_modules/normalize-wheel-es/",\
+        "packageDependencies": [\
+          ["normalize-wheel-es", "npm:1.2.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["npm-normalize-package-bin", [\
       ["npm:4.0.0", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/npm-normalize-package-bin-npm-4.0.0-d2d7e5e821-10c0.zip/node_modules/npm-normalize-package-bin/",\
@@ -3745,6 +4019,15 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["boolbase", "npm:1.0.0"],\
           ["nth-check", "npm:2.1.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["obug", [\
+      ["npm:2.1.1", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/obug-npm-2.1.1-029730d296-10c0.zip/node_modules/obug/",\
+        "packageDependencies": [\
+          ["obug", "npm:2.1.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -4343,6 +4626,16 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["strip-literal", [\
+      ["npm:3.1.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/strip-literal-npm-3.1.0-b0340463b3-10c0.zip/node_modules/strip-literal/",\
+        "packageDependencies": [\
+          ["js-tokens", "npm:9.0.1"],\
+          ["strip-literal", "npm:3.1.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["superjson", [\
       ["npm:2.2.6", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/superjson-npm-2.2.6-5f8063ac01-10c0.zip/node_modules/superjson/",\
@@ -4386,6 +4679,7 @@ const RAW_RUNTIME_STATE =
           ["@vitejs/plugin-vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:6.0.4"],\
           ["@vue/eslint-config-typescript", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:14.6.0"],\
           ["@vue/tsconfig", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:0.8.1"],\
+          ["element-plus", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:2.13.2"],\
           ["eslint", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:9.39.2"],\
           ["eslint-config-prettier", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:10.1.8"],\
           ["eslint-plugin-oxlint", "npm:1.42.0"],\
@@ -4397,6 +4691,8 @@ const RAW_RUNTIME_STATE =
           ["prettier", "npm:3.8.1"],\
           ["testtaskvue", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
+          ["unplugin-auto-import", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:21.0.0"],\
+          ["unplugin-vue-components", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:31.0.0"],\
           ["vite", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:7.3.1"],\
           ["vite-plugin-vue-devtools", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:8.0.6"],\
           ["vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:3.5.27"],\
@@ -4525,6 +4821,29 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["unimport", [\
+      ["npm:5.6.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unimport-npm-5.6.0-9f527ba1a3-10c0.zip/node_modules/unimport/",\
+        "packageDependencies": [\
+          ["acorn", "npm:8.15.0"],\
+          ["escape-string-regexp", "npm:5.0.0"],\
+          ["estree-walker", "npm:3.0.3"],\
+          ["local-pkg", "npm:1.1.2"],\
+          ["magic-string", "npm:0.30.21"],\
+          ["mlly", "npm:1.8.0"],\
+          ["pathe", "npm:2.0.3"],\
+          ["picomatch", "npm:4.0.3"],\
+          ["pkg-types", "npm:2.3.0"],\
+          ["scule", "npm:1.3.0"],\
+          ["strip-literal", "npm:3.1.0"],\
+          ["tinyglobby", "npm:0.2.15"],\
+          ["unimport", "npm:5.6.0"],\
+          ["unplugin", "npm:2.3.11"],\
+          ["unplugin-utils", "npm:0.3.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["unique-filename", [\
       ["npm:5.0.0", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unique-filename-npm-5.0.0-605f54f18e-10c0.zip/node_modules/unique-filename/",\
@@ -4546,6 +4865,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["unplugin", [\
+      ["npm:2.3.11", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-npm-2.3.11-b7d4d16287-10c0.zip/node_modules/unplugin/",\
+        "packageDependencies": [\
+          ["@jridgewell/remapping", "npm:2.3.5"],\
+          ["acorn", "npm:8.15.0"],\
+          ["picomatch", "npm:4.0.3"],\
+          ["unplugin", "npm:2.3.11"],\
+          ["webpack-virtual-modules", "npm:0.6.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
       ["npm:3.0.0", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-npm-3.0.0-66d6dd4522-10c0.zip/node_modules/unplugin/",\
         "packageDependencies": [\
@@ -4557,6 +4887,38 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["unplugin-auto-import", [\
+      ["npm:21.0.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-auto-import-npm-21.0.0-6efebdf257-10c0.zip/node_modules/unplugin-auto-import/",\
+        "packageDependencies": [\
+          ["unplugin-auto-import", "npm:21.0.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:21.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/unplugin-auto-import-virtual-e3bc945d3b/2/Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-auto-import-npm-21.0.0-6efebdf257-10c0.zip/node_modules/unplugin-auto-import/",\
+        "packageDependencies": [\
+          ["@nuxt/kit", null],\
+          ["@types/nuxt__kit", null],\
+          ["@types/vueuse__core", null],\
+          ["@vueuse/core", null],\
+          ["local-pkg", "npm:1.1.2"],\
+          ["magic-string", "npm:0.30.21"],\
+          ["picomatch", "npm:4.0.3"],\
+          ["unimport", "npm:5.6.0"],\
+          ["unplugin", "npm:2.3.11"],\
+          ["unplugin-auto-import", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:21.0.0"],\
+          ["unplugin-utils", "npm:0.3.1"]\
+        ],\
+        "packagePeers": [\
+          "@nuxt/kit",\
+          "@types/nuxt__kit",\
+          "@types/vueuse__core",\
+          "@vueuse/core"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["unplugin-utils", [\
       ["npm:0.3.1", {\
         "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-utils-npm-0.3.1-e00110cb77-10c0.zip/node_modules/unplugin-utils/",\
@@ -4564,6 +4926,41 @@ const RAW_RUNTIME_STATE =
           ["pathe", "npm:2.0.3"],\
           ["picomatch", "npm:4.0.3"],\
           ["unplugin-utils", "npm:0.3.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["unplugin-vue-components", [\
+      ["npm:31.0.0", {\
+        "packageLocation": "../Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-vue-components-npm-31.0.0-4cb1e2d99d-10c0.zip/node_modules/unplugin-vue-components/",\
+        "packageDependencies": [\
+          ["unplugin-vue-components", "npm:31.0.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:31.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/unplugin-vue-components-virtual-8c933cb4b5/2/Users/legeon/AppData/Local/Yarn/Berry/cache/unplugin-vue-components-npm-31.0.0-4cb1e2d99d-10c0.zip/node_modules/unplugin-vue-components/",\
+        "packageDependencies": [\
+          ["@nuxt/kit", null],\
+          ["@types/nuxt__kit", null],\
+          ["@types/vue", null],\
+          ["chokidar", "npm:5.0.0"],\
+          ["local-pkg", "npm:1.1.2"],\
+          ["magic-string", "npm:0.30.21"],\
+          ["mlly", "npm:1.8.0"],\
+          ["obug", "npm:2.1.1"],\
+          ["picomatch", "npm:4.0.3"],\
+          ["tinyglobby", "npm:0.2.15"],\
+          ["unplugin", "npm:2.3.11"],\
+          ["unplugin-utils", "npm:0.3.1"],\
+          ["unplugin-vue-components", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:31.0.0"],\
+          ["vue", "virtual:212903c1ceb450fc059b1d58054297c706c20962a38b4ee60255140920c5c317f7c646b1bcb20cbf60c9fd144f7947af4f3a07c7238f561acd120caa379f2384#npm:3.5.27"]\
+        ],\
+        "packagePeers": [\
+          "@nuxt/kit",\
+          "@types/nuxt__kit",\
+          "@types/vue",\
+          "vue"\
         ],\
         "linkType": "HARD"\
       }]\
@@ -4863,6 +5260,32 @@ const RAW_RUNTIME_STATE =
         "packagePeers": [\
           "@types/typescript",\
           "typescript"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["vue-demi", [\
+      ["npm:0.14.10", {\
+        "packageLocation": "./.yarn/unplugged/vue-demi-virtual-3bcf87980f/node_modules/vue-demi/",\
+        "packageDependencies": [\
+          ["vue-demi", "npm:0.14.10"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:a99422e874d208156dd9d6ebb211d238c2c2781bad5b97d698646bb56d7d911397accdf9aa3a680ce9b8d55360f7099b247d5b6cb7e147a60e80fe1509787400#npm:0.14.10", {\
+        "packageLocation": "./.yarn/unplugged/vue-demi-virtual-3bcf87980f/node_modules/vue-demi/",\
+        "packageDependencies": [\
+          ["@types/vue", null],\
+          ["@types/vue__composition-api", null],\
+          ["@vue/composition-api", null],\
+          ["vue", null],\
+          ["vue-demi", "virtual:a99422e874d208156dd9d6ebb211d238c2c2781bad5b97d698646bb56d7d911397accdf9aa3a680ce9b8d55360f7099b247d5b6cb7e147a60e80fe1509787400#npm:0.14.10"]\
+        ],\
+        "packagePeers": [\
+          "@types/vue",\
+          "@types/vue__composition-api",\
+          "@vue/composition-api",\
+          "vue"\
         ],\
         "linkType": "HARD"\
       }]\
